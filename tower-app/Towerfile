@@ -11,3 +11,7 @@ schedule = "*/15 * * * *"
 [[app.env]]
 name = "NIMBLE_API_KEY"
 secret = "NIMBLE_API_KEY"
+
+[[app.env]]
+name = "ANTHROPIC_API_KEY"
+secret = "ANTHROPIC_API_KEY"

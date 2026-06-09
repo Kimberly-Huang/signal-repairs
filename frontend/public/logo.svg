@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fglow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="tglow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="400" fill="#0a0a0f" rx="20"/>
+
+  <!-- Radial ambient glow -->
+  <circle cx="200" cy="180" r="170" fill="url(#glow)"/>
+
+  <!-- Shield -->
+  <path d="M200 58 L278 93 L278 188 Q278 252 200 292 Q122 252 122 188 L122 93 Z"
+        fill="#00ff88" fill-opacity="0.04" stroke="#00ff88" stroke-width="2"
+        stroke-opacity="0.3" filter="url(#fglow)"/>
+
+  <!-- Signal arcs — left -->
+  <path d="M150 154 Q140 177 150 200" fill="none" stroke="#00ff88"
+        stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M136 138 Q120 177 136 216" fill="none" stroke="#00ff88"
+        stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+
+  <!-- Signal arcs — right -->
+  <path d="M250 154 Q260 177 250 200" fill="none" stroke="#00ff88"
+        stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M264 138 Q280 177 264 216" fill="none" stroke="#00ff88"
+        stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+
+  <!-- Center pulse -->
+  <circle cx="200" cy="177" r="9" fill="#00ff88" opacity="0.15" filter="url(#fglow)"/>
+  <circle cx="200" cy="177" r="5" fill="#00ff88"/>
+
+  <!-- Repair pin (signal → fix) -->
+  <line x1="200" y1="177" x2="200" y2="218"
+        stroke="#00ff88" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+  <line x1="188" y1="208" x2="212" y2="208"
+        stroke="#00ff88" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+  <line x1="192" y1="218" x2="208" y2="218"
+        stroke="#00ff88" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+
+  <!-- Scan line -->
+  <rect x="135" y="176" width="130" height="1" fill="#00ff88" opacity="0.1"/>
+
+  <!-- Wordmark: single text with tspans for color control -->
+  <text font-family="'Courier New', Courier, monospace" font-size="30" font-weight="700"
+        text-anchor="middle" x="200" y="336" filter="url(#tglow)">
+    <tspan fill="#00ff88">signal</tspan><tspan fill="rgba(255,255,255,0.4)">.</tspan><tspan fill="rgba(255,255,255,0.75)">repairs</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="200" y="362" font-family="'Courier New', Courier, monospace" font-size="9"
+        fill="#00ff88" text-anchor="middle" opacity="0.38" letter-spacing="3">SUPPLY CHAIN DEFENSE</text>
+</svg>
