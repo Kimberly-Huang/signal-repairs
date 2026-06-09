@@ -155,7 +155,7 @@ export default function Home() {
       <nav className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-6 h-14 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <img src="/logo.svg" alt="signal.repairs" className="w-8 h-8 rounded-md" />
+            <img src="/icon.svg" alt="signal.repairs" className="w-8 h-8" />
             <span className="font-mono font-semibold text-foreground tracking-tight">
               signal<span className="text-accent">.</span>repairs
             </span>
