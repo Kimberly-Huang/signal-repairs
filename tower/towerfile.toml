@@ -1,0 +1,14 @@
+[app]
+name = "signal-repairs"
+description = "Signal.repairs — Supply Chain Black Swan Early Warning Pipeline"
+
+[app.run]
+file = "pipeline.py"
+function = "run_pipeline"
+
+[app.schedule]
+cron = "*/15 * * * *"  # Every 15 minutes
+
+[app.environment]
+NIMBLE_API_KEY = { secret = "NIMBLE_API_KEY" }
+ANTHROPIC_API_KEY = { secret = "ANTHROPIC_API_KEY" }

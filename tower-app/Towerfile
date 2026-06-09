@@ -1,0 +1,13 @@
+[app]
+name = "signal-repairs"
+description = "Signal.repairs — Supply Chain Black Swan Early Warning Pipeline"
+script = "./main.py"
+source = [
+  "./main.py",
+  "./requirements.txt",
+]
+schedule = "*/15 * * * *"
+
+[[app.env]]
+name = "NIMBLE_API_KEY"
+secret = "NIMBLE_API_KEY"
